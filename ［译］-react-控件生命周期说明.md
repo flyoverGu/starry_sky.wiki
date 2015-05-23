@@ -1,1 +1,0 @@
-    不错，这里是一篇翻译，原文戳[这里](https://facebook.github.io/react/docs/component-specs.html)
