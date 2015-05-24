@@ -27,8 +27,9 @@ node的调试器没有提供全部node命令，但是简单的命令像：下一
     9 foo();
 
 我看断点设置在第三行，然后执行`node debug test.js`
+
     node debug test.js
-< debugger listening on port 5858
+    < debugger listening on port 5858
 connecting... ok
 break in test.js:1
   1 var x = 5;
